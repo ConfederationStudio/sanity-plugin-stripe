@@ -13,13 +13,13 @@
     "@sanity/client": "^8.11.0",
     "groq-js": "^2.0.1",
     "next": "^16.4.3",
-    "next-sanity": "13.3.4",
+    "next-sanity": "13.6.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.20.0",
+    "sanity": "^7.1.0",
     "sanity-plugin-stripe": "workspace:*",
     "stripe": "^23.1.0",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@types/node": "^24",
