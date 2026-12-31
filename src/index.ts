@@ -2,6 +2,8 @@
  * `sanity-plugin-stripe`: the Studio's side. The site imports `sanity-plugin-stripe/react` and
  * `sanity-plugin-stripe/server` instead.
  */
+import '@sanity/ui/styles.css'
+
 export {stripeCommerce} from './studio/plugin'
 export type {ShippingRegionInput, StripeCommerceConfig, TaxClass} from './studio/config'
 export type {
